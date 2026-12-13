@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Secrets: never commit these
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.kdbx
+secrets/
+credentials*
+
+# Captures and scan output can hold real addresses and data:
+# clean them up before adding by hand
+*.pcap
+*.pcapng
+*.cap
+scans/raw/
+
+# Private working notes
+private/
+notes-private/
+
+# Editors
+.vscode/
+.idea/
+*.swp
