@@ -14,4 +14,4 @@ Everything here was done in my own isolated lab or on platforms built for practi
 
 | Area | Item |
 |---|---|
-| Lab | Home lab: Kali Linux attacker and Ubuntu Server target on an isolated network *(write-up coming)* |
+| Lab | [Home lab: Kali Linux attacker and Ubuntu Server target on an isolated network](labs/home-lab.md) |
